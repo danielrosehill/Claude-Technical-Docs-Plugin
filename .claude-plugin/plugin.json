@@ -1,0 +1,12 @@
+{
+  "name": "technical-docs",
+  "version": "1.0.0",
+  "description": "Claude Code plugin: technical documentation workflow — README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, fix-note archival, with api-reference/code-docs/environment-docs/dev-notebook variants.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Claude-Technical-Docs-Plugin",
+  "license": "MIT",
+  "keywords": ["documentation", "readme", "api-reference", "changelog", "tech-stack", "dev-notebook"]
+}

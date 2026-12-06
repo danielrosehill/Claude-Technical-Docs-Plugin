@@ -1,0 +1,9 @@
+{
+  "name": "ai-attribution-plugin",
+  "version": "0.1.0",
+  "description": "Adds a transparent human-AI attribution section to a project README, documenting which parts of the work were human-authored and which were AI-assisted or AI-generated.",
+  "author": {
+    "name": "Daniel Rosehill"
+  },
+  "license": "MIT"
+}

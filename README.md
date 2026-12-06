@@ -1,6 +1,6 @@
 # technical-docs
 
-Claude Code plugin: technical documentation workflow — README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, and fix-note archival, with `api-reference`, `code-docs`, `environment-docs`, and `dev-notebook` workspace variants.
+Claude Code plugin: technical documentation workflow — README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, fix-note archival, licensing, badges and human-AI attribution notes, with `api-reference`, `code-docs`, `environment-docs`, and `dev-notebook` workspace variants.
 
 Part of the [danielrosehill Claude Code marketplace](https://github.com/danielrosehill/Claude-Code-Plugins).
 
@@ -23,7 +23,8 @@ Part of the [danielrosehill Claude Code marketplace](https://github.com/danielro
 **Licensing / attribution / badges**:
 
 - `add-mit-license`, `choose-license`
-- `note-ai-human-attrib`, `add-vibe-coding-disclosure`, `add-watermark`, `add-wip`
+- `note-ai-human-attrib` — add a "Human & AI Authorship" section to the README describing who did what (absorbed the former `ai-attribution` plugin's `add-attribution` command)
+- `add-vibe-coding-disclosure`, `add-watermark`, `add-wip`
 - `shields-badges`, `repo-links-as-badges`
 
 **Fix-note archival**:
@@ -46,6 +47,10 @@ Scaffolds a new documentation workspace, personalises `CLAUDE.md` from `~/.claud
 - **`code-docs`** — general codebase docs: stack, reference, architecture, changelog.
 - **`environment-docs`** — split `for-agent/` and `for-human/` environment documentation.
 - **`dev-notebook`** — developer notebook: entries, snippets, references.
+
+## History
+
+- **2026-12-06** — Folded in `ai-attribution` ([danielrosehill/Claude-AI-Attribution-Plugin](https://github.com/danielrosehill/Claude-AI-Attribution-Plugin) at `134b00ca48f5b790aa7520bf115f6de5334623b0`). Its single command `add-attribution` did the same job as `note-ai-human-attrib` and was merged into it; the original README, plugin.json and command are kept under `earlier/Claude-AI-Attribution-Plugin/` (see `earlier/.manifest`).
 
 ## License
 

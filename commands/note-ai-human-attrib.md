@@ -1,29 +1,27 @@
-Please add a human-AI attribution section to the README.md of this repository.
+Add a human-AI attribution section to the README.md of this repository.
 
-I add this attribution section out of a conviction that:
+This section exists because agentic AI should be used liberally and without shame, humans should be transparent about using it, and it is good practice to say which parts of a project were the human's work and which were generated or enhanced by AI.
 
-- Agentic AI should be used liberally and without shame 
-- Humans should be transparent about their use of it 
-- It should also be a best practice that humans are transparent about what parts of the repo were their work and which parts were the work of AI (entirely) or enhanced by AI
+Ask the user to describe the authorship split between their own contributions and the AI's, unless they already gave it (you may already know much of it from the session). For example:
 
-On the next turn, I will provide you with notes outlining the authorship split, which you are probably already aware of.
+"I wrote the prompts, created the scaffold, and came up with the idea. Claude refactored the code, added error handling, and wrote the documentation."
 
-As an example:
+Once you have it:
 
-"I wrote the prompts, created the scaffold, and came up with this idea. You turned my messy prompts into something readable, enhanced the managerial configs, and wrote the readme."
+1. Insert an attribution section into README.md near the end of the file. If an attribution or acknowledgements section already exists (for example crediting other projects), slot this one in after it. Use a clear heading such as `## Human & AI Authorship`.
 
-After you get this back from the user, you should:
+2. In that section, describe factually and neutrally:
+   - what the user contributed directly
+   - what was AI-assisted or AI-generated
 
-- Insert this into the relevant part of the README.md. Typically, attributions are at the end. If there is an existing attribution section (e.g. the author notes the work of other projects) you can slot this one in after.
+3. After the attribution content, add this under a sub-heading one level lower than the attribution heading:
 
-After the attribution, add the following text. Use a lower level heading than the attribution header so that it is clear that this text is part of the hierarchy.
+   ### About this attribution
 
-## What is this?
+   This attribution section promotes transparent use of AI tools. Projects that clearly distinguish human and AI contributions help set a healthy norm for the broader developer community.
 
-I add this readme disclaimer to support the transparent use of AI tools. For the slash command, visit [this repository](https://github.com/danielrosehill/AI-Human-Attribution-Adder).
+4. Stage README.md, commit with a short message such as "Add human-AI attribution to README", and push.
 
-//
+Confirm when done and show the section that was added.
 
-Then:
-
-- Add, commit, push.
+For a badge-style "AI assisted" notice instead of a written split, use `add-vibe-coding-disclosure`.
